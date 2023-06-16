@@ -6,12 +6,11 @@ Before you start editing, make sure that the previous year's schedule is archive
 
  - [ ] make a subfolder within the `schedule` folder that is named YYYY (where YYYY is the previous year)
  - [ ] copy (cp) index.md from the `schedule` folder into in the `YYYY` folder
- - [ ] copy (cp) shadow.md to YYYY_shadow.md within the `schedule` folder
 
 Once that is done, you can edit the shadow.md file:
 
  - [ ] update the dates for the clinic
  - [ ] rearrange the schedule to reflect updated dates/times for all sessions (using [markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) formatting)
  - [ ] update assignments for all sessions (using "(faculty_name)" to designate the faculty / mentor name, replacing "facutly_name" with the name of the file associated with the relevant person [in this folder](https://github.com/ICI3D/ICI3D.github.io/tree/master/_data/team))
- - [ ] You can use "SHADOW" at the front of a line to make that line only appears on the shadow schedule but not the participants' schedule; this is useful e.g. for showing the timing of faculty meetings
- - [ ] You an also use "NOTE" after content on a line to hide just the content after NOTE on the main (participants') schedule; this is useful e.g. for providing links to faculty reference material for the session or reminders to the people running the session of how the timing should be broken down for different parts of the session
+ - [ ] You can use "{: .shadow}" at the front of a line to make that line only appears on the shadow schedule but not the participants' schedule; this is useful e.g. for showing the timing of faculty meetings
+ - [ ] You an also use "{: .shadow}" as a formatting tag to hide specific content on the main (participants') schedule - e.g., `_this will hide the italic text_{: .shadow}`, `**this will hide the bold text**{: .shadow}`, `[this will hide the link](www.ici3d.org){: .shadow}`; this is useful e.g. for providing links to faculty reference material for the session or reminders to the people running the session of how the timing should be broken down for different parts of the session
